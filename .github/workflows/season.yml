@@ -1,0 +1,51 @@
+name: Seasonal theme
+
+# Every night just after midnight in Japan, switch the profile to the Christmas theme
+# (25 Nov – 6 Jan) or back to the default theme. It only commits when something changed.
+on:
+  schedule:
+    - cron: "7 15 * * *" # 00:07 JST
+  workflow_dispatch:
+    inputs:
+      theme:
+        description: Theme to apply (auto follows the calendar)
+        type: choice
+        options: [auto, default, christmas]
+        default: auto
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seasonal-theme
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Apply theme
+        id: season
+        env:
+          THEME: ${{ inputs.theme || 'auto' }}
+        run: |
+          python3 scripts/season.py "$THEME" | tee season.log
+          echo "theme=$(sed -n 's/^theme=//p' season.log)" >> "$GITHUB_OUTPUT"
+          rm season.log
+
+      - name: Commit if the theme changed
+        env:
+          THEME: ${{ steps.season.outputs.theme }}
+        run: |
+          git add README.md assets
+          if git diff --cached --quiet; then
+            echo "Already on the $THEME theme."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): switch to the $THEME theme"
+          git push

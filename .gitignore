@@ -1,0 +1,3 @@
+# Font files are downloaded by scripts/build_assets.py; only the subset copies embedded in the SVGs are committed.
+scripts/.fonts/
+__pycache__/

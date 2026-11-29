@@ -424,12 +424,12 @@ def hero(scheme: str, xmas: bool, mobile: bool) -> str:
 
 # ── STATUS TERMINAL ──────────────────────────────────────────────────────────
 STATUS = [
-    ("role", "AI Research & Development Engineer Intern"),
-    ("studying", "NCC Level 5 Diploma in Computing → BSc (Hons) Computer Science"),
-    ("learning", "IBM RAG & Agentic AI · IBM AI Engineering (Coursera)"),
-    ("reading", "AI Engineering (Huyen) · Designing Multi-Agent Systems (Dibia)"),
-    ("building", "a RAG assistant with its own evaluation harness"),
-    ("next", "AZ-900 → AI-900 → AI-102"),
+    ("focus", "agentic AI · multi-agent systems · LLM apps"),
+    ("mode", "autonomous agents, human-in-the-loop"),
+    ("models", "Claude · Gemini · OpenAI API"),
+    ("toolbelt", "RAG · MCP · tool calling · agent memory"),
+    ("stack", "Python · C# / .NET · TypeScript · React"),
+    ("shipped", "4 projects · see featured builds ↓"),
     ("based in", "Japan"),
 ]
 

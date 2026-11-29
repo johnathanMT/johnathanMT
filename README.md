@@ -32,14 +32,14 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/status-m-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/status-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
-  <img src="assets/status-light.svg" alt="Terminal: agent status for operator johnathanMT — online. Role: AI Research and Development Engineer Intern. Studying: NCC Level 5 Diploma in Computing, then BSc (Hons) Computer Science. Learning: IBM RAG and Agentic AI, IBM AI Engineering. Reading: AI Engineering by Chip Huyen and Designing Multi-Agent Systems by Victor Dibia. Building: a RAG assistant with its own evaluation harness. Next: AZ-900, AI-900, AI-102. Based in Japan." width="100%">
+  <img src="assets/status-light.svg" alt="Terminal: agent status for operator johnathanMT — online. Focus: agentic AI, multi-agent systems and LLM apps. Mode: autonomous agents with a human in the loop. Models: Claude, Gemini, OpenAI API. Toolbelt: RAG, MCP, tool calling, agent memory. Stack: Python, C# and .NET, TypeScript, React. Shipped: 4 projects. Based in Japan." width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/about-m-dark.svg">
   <source media="(max-width: 640px)" srcset="assets/about-m-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-  <img src="assets/about-light.svg" alt="What I do: build AI agents and multi-agent systems; design LLM workflows with tool use and RAG; ship reliable AI products; keep learning Azure AI Foundry, agent design patterns and reinforcement learning." width="100%">
+  <img src="assets/about-light.svg" alt="What I do: build AI agents and multi-agent systems; design LLM workflows with tool use and RAG; ship reliable AI products; automate repetitive work with agents." width="100%">
 </picture>
 
 <picture>
